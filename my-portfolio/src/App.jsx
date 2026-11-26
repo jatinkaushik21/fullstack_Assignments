@@ -36,11 +36,11 @@ function App() {
 
       <section id="home" className="hero">
         <p className="tag">WELCOME TO MY PORTFOLIO</p>
-        <h1>Hi, I'm <span>Shailendra</span></h1>
-        <h2>React Developer & MCA Student</h2>
+        <h1>Hi, I'm <span>jatin kaushik</span></h1>
+        <h2>fullstack Developer & MCA Student</h2>
         <p>
           I love building websites and exploring new technologies.
-          Currently learning Full Stack Development and AI/ML.
+          Currently learning FullStack Development and AIML.
         </p>
         <a href="#projects" className="btn">Explore My Work</a>
       </section>
@@ -92,7 +92,7 @@ function App() {
       </section>
 
       <footer>
-        <p>© 2026 Shailendra | All Rights Reserved</p>
+        <p>© 2026 jatin kaushik | All Rights Reserved</p>
       </footer>
     </div>
   );
